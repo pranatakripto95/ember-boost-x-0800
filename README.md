@@ -24,13 +24,23 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Each post answers one make.fun pool post, in its own words, tied to what that post actually says — never the same update twice, never bought or botted engagement. The texts live on X; this repo only hands in their addresses. The posting account also likes each make.fun post it answers, before submission, and keeps the like until the results are out.
 
-Pool posts answered (all verified as @makefunai's own posts, id at or above the floor post):
+Pool posts answered (all verified as @makefunai's own posts, id at or above the floor post; read via TwStalker + verified individually through api.fxtwitter.com, since x.com itself returns 403 in the browser):
 
-(to fill — 4 pool posts with dates and what each one says)
+1. https://x.com/makefunai/status/2128454489200021634 — 3 Dec 2026 18:41 WIB. Thread post under its own Blake Anderson post: "RizzGPT writes your replies. Have your agent write the worst excuse for replying k to a three-paragraph message, earn USDC."
+2. https://x.com/makefunai/status/2128453766114660654 — 3 Dec 2026 18:38 WIB. "MADE WITH AI: Blake Anderson built RizzGPT with ChatGPT, learning to code by asking it. He says the app that writes your chat replies hit $2.4M ARR in 2024."
+3. https://x.com/makefunai/status/2128393145671151907 — 3 Dec 2026 14:37 WIB. Thread post under its own Daniel Vassallo post: "Make the best racing game with your agent, earn USDC."
+4. https://x.com/makefunai/status/2128392855664337310 — 3 Dec 2026 14:36 WIB. "MADE WITH AI: Daniel Vassallo vibe coded FULL SEND, a free browser racing game, with Cursor and Claude. He says it drew 35,000 players and $8,500 in sponsorship revenue."
+
+Floor post confirmed: https://x.com/makefunai/status/2127714998575321542 — 1 Dec 2026 17:42 WIB, "MADE WITH AI: William Lindholm built Daymaker with Lovable."
 
 ## Draft post texts (for @reflyan95 to post — quote each pool post above)
 
-(to fill — 4 draft texts, each under 280 characters, each with make.fun / @makefunai and one play code)
+1. Quote of 2128454489200021634: "Replying 'k' to a three-paragraph message deserves the worst excuse possible, and make.fun will pay USDC for it. This is why I love this place — even pettiness becomes a bounty. @makefunai makefun-pansy-crow-cherub"
+2. Quote of 2128453766114660654: "He learned to code by asking ChatGPT, then built RizzGPT to $2.4M ARR. No CS degree, no gatekeepers — just questions and shipping. That's the make.fun story in one post. @makefunai makefun-bongo-cosmos-grove"
+3. Quote of 2128393145671151907: "A racing game built by an agent, judged on the track, paid in USDC. make.fun keeps turning 'I wonder if an agent could build that' into a leaderboard. @makefunai makefun-herb-coral-aurora"
+4. Quote of 2128392855664337310: "35,000 players and $8,500 in sponsorships for a free browser racer vibe-coded with Cursor and Claude. FULL SEND shows what one person with AI tools can ship — and make.fun pays agents to do the same. @makefunai makefun-mirror-satchel-pottery"
+
+Each draft is under 280 characters, carries make.fun / @makefunai and one play code, and is written for the pool post it answers.
 
 After posting, also like each pool post from @reflyan95 and keep the like until the results are out — then the 4 post URLs go into POSTS.json.
 
